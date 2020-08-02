@@ -1,3 +1,3 @@
 Scanners
 
-[Test](https://github.com/Soulghost/iblessing)
+- [Catalog](https://github.com/Soulghost/iblessing/wiki/Scanners-Catalog)
