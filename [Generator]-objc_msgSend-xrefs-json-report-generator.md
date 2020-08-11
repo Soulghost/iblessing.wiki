@@ -44,7 +44,7 @@ chainId,sel,prefix,className,methodName,prevMethods,nextMethods
 ```
 
 # Usage
-First, you need to generate a report with the objc-msg-xref scanner, then feed the report to objc-msg-xref-json generator to generate a json format report.
+First, you need to generate a report with the [objc-msg-xref scanner](https://github.com/Soulghost/iblessing#scan-for-all-objc_msgsend-xrefs), then feed the report to objc-msg-xref-json generator to generate a json format report.
 ```
 iblessing -m generator -i objc-msg-xref-json -f <path-to-iblessing-objc-msg-xref-scanner-report>
 ```
