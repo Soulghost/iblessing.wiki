@@ -1,6 +1,9 @@
 # Introduction
 Convert an iblessing objc_msgSend xrefs report to json format.
 
+# Version
+[iblessing 0.2.2](https://github.com/Soulghost/iblessing/releases/tag/beta-0.2.2) and above.
+
 ## Raw Report
 ```
 $ head /Users/soulghost/Desktop/git/iblessing-public/iblessing/build/Debug/iblessing-sample_method-xrefs.iblessing.txt
