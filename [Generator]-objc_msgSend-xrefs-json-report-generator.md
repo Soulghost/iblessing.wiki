@@ -4,6 +4,13 @@ Convert an iblessing objc_msgSend xrefs report to json format.
 # Version
 [iblessing 0.2.2](https://github.com/Soulghost/iblessing/releases/tag/beta-0.2.2) and above.
 
+# Usage
+First, you need to generate a report with the [objc-msg-xref scanner](https://github.com/Soulghost/iblessing#scan-for-all-objc_msgsend-xrefs), then feed the report to objc-msg-xref-json generator to generate a json format report.
+```
+iblessing -m generator -i objc-msg-xref-json -f <path-to-iblessing-objc-msg-xref-scanner-report>
+```
+
+# Preview
 ## Raw Report
 ```
 $ head /Users/soulghost/Desktop/git/iblessing-public/iblessing/build/Debug/iblessing-sample_method-xrefs.iblessing.txt
@@ -44,10 +51,4 @@ chainId,sel,prefix,className,methodName,prevMethods,nextMethods
 		}]
 	} /**...*/]
 }
-```
-
-# Usage
-First, you need to generate a report with the [objc-msg-xref scanner](https://github.com/Soulghost/iblessing#scan-for-all-objc_msgsend-xrefs), then feed the report to objc-msg-xref-json generator to generate a json format report.
-```
-iblessing -m generator -i objc-msg-xref-json -f <path-to-iblessing-objc-msg-xref-scanner-report>
 ```
