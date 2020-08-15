@@ -7,7 +7,7 @@ Generate an IDA Symbolic Script from symbol file.
 # Usage
 First, you need to generate a symbol file from jtool2 or other tools, let's take xnu kernel as an example:
 ```
-JTOOLDIR=. jtool2 --analyze ../kernelcache.dec
+> JTOOLDIR=. jtool2 --analyze ../kernelcache.dec
 
 > head kernelcache.dec.ARM64
 0x1|_nstat_control_disconnect|
