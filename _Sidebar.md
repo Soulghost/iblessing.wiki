@@ -5,3 +5,6 @@
 - [predicate](#)
 - [symbol-wrapper](#)
 - [symbol-xref](#)
+
+# Generators
+- [ida-symbolic](#)
