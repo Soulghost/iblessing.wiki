@@ -7,4 +7,4 @@
 - [symbol-xref](#)
 
 # Generators
-- [ida-symbolic](#)
+- [ida-symbolic](https://github.com/Soulghost/iblessing/wiki/%5BGenerator%5D-IDA-Symbolic-Script-From-Symbol-File)
