@@ -2,7 +2,7 @@
 - iblessing version >= 0.4.5
 
 # Objc Call Snapshots
-The objc-msg-xref scanner will produce a call snapshots in json format, it records all parameter snapshots before calling objc_msgSend:
+The objc-msg-xref scanner will produce a call snapshots in json format (binary_call-snapshots.iblessing.json), it records all parameter snapshots before calling objc_msgSend:
 
 In order to reduce the size of json as much as possible, most of the keys are abbreviated, snapshots of each call follows the format below:
 - id -> method id in xref report
