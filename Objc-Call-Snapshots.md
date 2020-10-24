@@ -1,5 +1,5 @@
 # Requirements
-- iblessing version >= 0.4.4
+- iblessing version >= 0.4.5
 
 # Objc Call Snapshots
 The objc-msg-xref scanner will produce a call snapshots in json format, it records all parameter snapshots before calling objc_msgSend:
