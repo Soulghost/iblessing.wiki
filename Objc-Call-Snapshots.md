@@ -138,3 +138,4 @@ In order to reduce the size of json as much as possible, most of the keys are ab
 # Limit
 - There is currently no SIMD support, so floating-point argument parsing is not supported.
 - There is no objc runtime simulation procedure now, so we can only get type of some objc objects and the values of const strings.
+- In order to be cross-platform, we cannot use Foundation framework, so the method signature parsers is not so reliable for some complex C++ template types.
