@@ -1,8 +1,21 @@
-# Limit
+# Requirements
 - iblessing version >= 0.4.4
 
 # Objc Call Snapshots
 The objc-msg-xref scanner will produce a call snapshots in json format, it records all parameter snapshots before calling objc_msgSend:
+
+In order to reduce the size of json as much as possible, most of the keys are abbreviated, snapshots of each call follows the format below:
+- id -> method id in xref report
+- cls -> class name
+- clsa -> class address
+- m -> method name
+- ma -> method implementation address
+- calls -> all snapshots for this method (ignore self and cmd, starts from X2)
+- e -> [type encoding](https://nshipster.com/type-encodings/)
+- t -> type name
+- v -> value
+- r -> is resolved
+- p -> is primary type
 
 ```json
 {
@@ -121,3 +134,7 @@ The objc-msg-xref scanner will produce a call snapshots in json format, it recor
 	"version": "0.1"
 }
 ```
+
+# Limit
+- There is currently no SIMD support, so floating-point argument parsing is not supported.
+- There is no objc runtime simulation procedure now, so we can only get type of some objc objects and the values of const strings.
